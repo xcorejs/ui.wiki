@@ -1,6 +1,6 @@
-We do not determine timing because circumstances may change. We are just a few of developers, our priorities depend on our projects and its needs.
+We do not determine timing because circumstances may change. Our team consists just of few developers, our priorities depend on our projects and its needs.
 
-Below is our projection of components that we think are probably important for design system or UI implementation. For visually complex we have prepared graphic proposal/specification.
+Below is our projection of components that we think are important for design system or UI implementation. For visually complex ones we have prepared graphic proposal / specification.
 
 ## Layout
 
