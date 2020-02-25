@@ -19,9 +19,9 @@ Component | Status
 --- | ---
 Text | ✅
 Typography | ✅
-Heading aliases |  ❌
-Semantic elements/aliases | ❌
-[List](https://invis.io/D2TZWRIFYEZ#/391742412_List) | ❌
+Heading aliases |  ✔️
+Semantic elements/aliases | ✔️
+[List](https://invis.io/D2TZWRIFYEZ#/391742412_List) | ✔️
 
 ## Forms
 Component | Status
@@ -59,12 +59,14 @@ Component | Status
 [Close button](https://invis.io/D2TZWRIFYEZ#/390725091_CloseButton) | 🛠
 [Icon](https://invis.io/D2TZWRIFYEZ#/390308184_Icon) | ✔️
 [Tag](https://invis.io/D2TZWRIFYEZ#/390513523_Tag) | ✔️
-[Card](https://invis.io/D2TZWRIFYEZ#/390516154_Card) | ✅
+[Card](https://invis.io/D2TZWRIFYEZ#/390516154_Card) | ✔️
 [Spinner](https://invis.io/D2TZWRIFYEZ#/390725090_Spinner) | ❌
-[Collapse](https://invis.io/D2TZWRIFYEZ#/392171572_Collapse) | ❌
+[Collapse](https://invis.io/D2TZWRIFYEZ#/392171572_Collapse) | ✔️
 [Lightbox](https://invis.io/D2TZWRIFYEZ#/393692340_Lightbox) | ❌
 [Avatar](https://invis.io/D2TZWRIFYEZ#/395350528_Avatar) | ❌
 [Progress](https://invis.io/D2TZWRIFYEZ#/395363071_Progressbar) | ❌
 [Divider](https://invis.io/D2TZWRIFYEZ#/396074457_Divider) | ❌
 [Spacer](https://invis.io/D2TZWRIFYEZ#/396074456_Spacer) | ❌
 Carousel | ❌
+AspectRatio | ✔️
+Img | ✔️
